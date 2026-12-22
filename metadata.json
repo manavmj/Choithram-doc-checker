@@ -1,0 +1,6 @@
+{
+  "name": "Choithram AI Review",
+  "description": "Academic document intelligence and AI-powered review platform for Choithram School supporting PDF, Word, Excel, and scanned documents with interactive annotations, bilingual English/Hindi reports, and branded exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
